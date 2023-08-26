@@ -208,6 +208,7 @@ Standard UV scrolling animation options
 <br> `UV Y Scroll Speed:` Controls speed of the uv scrolling for the X axis
 <br> `UV X Scroll Swing:` Turns on or off the swing effect on the X axis. 
 <br> `UV Y Scroll Swing:` Turns on or off the swing effect on the Y axis. 
+
 https://github.com/Melioli/HoyoToon/assets/46613923/7584bb51-ed87-4f4b-8112-c2d63245db4d
 
 
