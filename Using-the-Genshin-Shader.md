@@ -122,7 +122,7 @@ If your model uses the base or weapon material type with the shadow ramps turned
 <br> `Shadow Transition Softness 1-5:` These 5 sliders control the softness of the shadow edge. 
 <br><h4>DayTime Colors</h4>
 These are the warm/day time colors used as the shadow color if you turn off the shadow ramps. 
-<br><h4>Shadow Transitions</h4>  
+<br><h4>NightTime Colors</h4>  
 These are the cool/night time colors used as the shadow color if you turn off the shadow ramps and enable night time mode.
 
 ### Rim Light
