@@ -2,7 +2,7 @@
 If your model comes with a material JSON ripped using Asset Studio, you can use the material generation script that comes with the shaders. 
 You can do this by selecting all the jsons, right clicking, and choosing the `Generate GI Materials` script. This will generate a new material with all the properties and variants set properly. The only thing that wont be set are the textures, you will need to do that yourself. 
 
-![HoyoToon_GeneratingMaterials](https://github.com/Melioli/HoyoToon/assets/46613923/ba40a245-2557-4802-8104-7f58e41cc359)
+![HoyoToon_GeneratingMaterials](https://github.com/Melioli/HoyoToon/assets/46613923/62d206cb-71fe-4cbf-8e5a-b567a797e8e9)
 
 # Modifying Material Properties
 The shader comes with a lot of properties for you to modify and play around with yourself. 
@@ -29,7 +29,7 @@ There are 5 tint colors. Each of these are linked to either the material mask te
 <br> `Tint Color 4:` RGB Color picker. If the Material Color Mask is enabled this will use the green channel of the Material Mask texture to blend itself over the previous Tint Color. Otherwise its linked to the first region of the material ID mask (#4E4E4E)
 <br> `Tint Color 5:` RGB Color picker. If the Material Color Mask is enabled this will use the blue channel of the Material Mask texture to blend itself over the previous Tint Color. Otherwise its linked to the first region of the material ID mask (#B1B1B1)
 
-https://github.com/Melioli/HoyoToon/assets/31974197/0dc21099-e118-48bb-85eb-282bbab1c628
+https://github.com/Melioli/HoyoToon/assets/46613923/9f495a2c-68f8-4cda-b663-bc3f849d93e8
 
 
 ### Alpha Options 
@@ -46,7 +46,7 @@ The blue channel of the normal map texture contains a detail line texture. This 
 <br> `Texture Line Distance Control:` These are XYZ values that correspond to the scale of the lines across certain distances. X = far, Y = mid, Z = near.
 <br> `Texture Line Color:` HDR Color Picker, this is the color tint for the detail lines. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/d07fe184-1589-4fa5-b774-0ee01949f709
+https://github.com/Melioli/HoyoToon/assets/46613923/3f718f5d-6446-4d31-9ebd-8639146eb937
 
 
 ### Material IDs
@@ -65,7 +65,7 @@ Where the normal mapping options are. This will affect the shadows, specular, an
 <br> `Normal Map:` Toggling the check box will enable the normal mapping as well as reveal the texture slot where you can load your normal map. <b>If you see somethig pop up under the texture slot when you load the texture saying that it is not marked as a normal map, ignore this.</b>
 <br> `Normal Map Scale:` This slider controls the influence the normal map has on the model. 
 
-![image](https://github.com/Melioli/HoyoToon/assets/46613923/7764ef90-330a-4cf5-823d-eac47c6241bd)
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/7e5353b6-63d9-476d-8fe4-91ff9acea8f5)
 
 ## Weapon 
 This menu will only appear if your material type is set to `Weapon`.
@@ -91,7 +91,8 @@ This menu will only appear if your material type is set to `Face`.
 This contains the necessary options to control the face shading. 
 <br>
 
-![image](https://github.com/Melioli/HoyoToon/assets/46613923/4a8c807b-319a-4402-9f86-29ab1fffbbcf)
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/80bfa405-7b6a-4b96-b64c-954c71eb470b)
+
 <br> 
 `Flip Face Lighting:` Flips the face shadow direction.
 <br> `Face Shadow Texture:` This texture slot is where the `Avatar_Tex_Face_Shadow` texture goes. 
@@ -132,7 +133,8 @@ Genshin Impact uses a screenspace effect for its main set of rim lights.
 <br> `Rim Light Intensity:` This value controls the over all intesnity of the rim light.
 <br> `Rim Light Thickness:` This slider controls the overall thickness of the rim light. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/462780b5-4c83-44a1-834a-6c360e400132
+https://github.com/Melioli/HoyoToon/assets/46613923/08e41933-5cf8-4203-9499-fda95b56e4b5
+
 
 ## Reflections
 There are two kinds of reflections on genshin impact models: `Metallic` & `Specular`.
@@ -156,7 +158,7 @@ Genshin uses a greyscale matcap sphere map specifically so they can adjust the c
 <br> `Metallic Specular Color:` RGB Color picker, this is the color of the specular highlight. 
 <br> `Metallic Sharp Layer Color:` RGB Color picker, this is the color of the sharp specular highlight. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/36ddfb63-b925-4e50-acf7-8e1f5539cdfa
+https://github.com/Melioli/HoyoToon/assets/46613923/9cf5f8df-ae0d-4bcc-bac8-81500254b195
 
 
 ### Specular Reflections
@@ -166,7 +168,8 @@ Genshin's other form of reflection. Specular Highlights. These work like your st
 <br> `Specular Multiplier 1-5:` The intensity of the specular highlights for each of the sub materials. 
 <br> `Specular Color:` RGB Color picker, this is the specular color for the entire material.
 
-https://github.com/Melioli/HoyoToon/assets/46613923/59bf0cc7-dfc6-4115-b327-f9b2b65098b5
+https://github.com/Melioli/HoyoToon/assets/46613923/e0cb54fc-3f0d-4e04-a836-82f5bb87d379
+
 
 ## Outlines
 Outline settings
@@ -180,7 +183,9 @@ Outline settings
 <br>`Outline Width Adjust Scales:` This property controls the width scale of the outlines at certain distances. X = near, Y = mid, Z = far.
 <br>`Outline Width Adjust Zs:` These are the distance values that are used for determining which width scales to use.  X = near, Y = mid, Z = far.
 
-https://github.com/Melioli/HoyoToon/assets/46613923/f64ae0c3-39f0-41da-bb1c-cb45a383a100
+
+https://github.com/Melioli/HoyoToon/assets/46613923/a1565106-c332-4b01-99cb-2d5595ec6a86
+
 
 ## Special Effects
 There are a few special effects to use on your materials. 
@@ -199,7 +204,8 @@ Adds an emissive (glow) effect to the material depending on the values inputted.
 <br>`Minimum Pulse Strength:` Controls the minimum value emission strength in the pulse animation. 
 <br>`Maximum Pulse Strength:` Controls the maximum value emission strength in the pulse animation. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/2f8803a4-5693-4bb6-ac88-a46eab44dc86
+https://github.com/Melioli/HoyoToon/assets/46613923/1a6b0d50-b0f1-48c8-981d-962bab449cf2
+
 
 
 ### Texture Animation
@@ -210,8 +216,7 @@ Standard UV scrolling animation options
 <br> `UV X Scroll Swing:` Turns on or off the swing effect on the X axis. 
 <br> `UV Y Scroll Swing:` Turns on or off the swing effect on the Y axis. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/7584bb51-ed87-4f4b-8112-c2d63245db4d
-
+https://github.com/Melioli/HoyoToon/assets/46613923/5db1e7fe-5c21-4063-8c71-6be917507624
 
 ### Star Cloak
 <br> This is the parallax effect that both Paimon and Dainsleif use on their cloaks.  
@@ -245,7 +250,8 @@ In order to give the stars and clouds varying colors, genshin uses a color ramp 
 <br> `Cloud Texture Height:` The UV position offset of the cloud texture. 
 
 
-https://github.com/Melioli/HoyoToon/assets/31974197/bdd75a52-3b06-4d25-adb4-ae62256a8e1f
+https://github.com/Melioli/HoyoToon/assets/46613923/8be02652-1f88-4d27-9bad-af537b02ed12
+
 
 ### Fresnel
 This is another rim light effect. 
