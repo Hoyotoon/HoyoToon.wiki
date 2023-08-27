@@ -3,7 +3,9 @@
 # Setting up your unity project
 The shader requires that your unity project use the built-in render pipeline as well as setting the color space to linear rather than gamma. 
 You can change the color space setting here: **Edit > Project Settings > Player > Other Settings > Color Space**
-![image](https://github.com/Melioli/HoyoToon/assets/46613923/95016d62-b4fe-4024-b4ec-4a50400cd853)
+
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/63c50afb-3e5a-4de0-b93e-a3d2d964b38f)
+
 
 # Texture import settings
 To ensure the shader works properly textures have specific import settings:
@@ -24,7 +26,8 @@ To ensure the shader works properly textures have specific import settings:
 # Generating Secondary normals for outlines
 Both Genshin and Star Rail often use a secondary set of normals as the outline factor. Along side the shader, there is a script for generating them and storing them inside the tangent data block.
 
-https://github.com/Melioli/HoyoToon/assets/46613923/91a98f71-b39e-4f34-ba27-7c44f16a53dc
+https://github.com/Melioli/HoyoToon/assets/46613923/eb85e50d-9448-436b-aa7b-3b9e52c3ae68
+
 
 
  
