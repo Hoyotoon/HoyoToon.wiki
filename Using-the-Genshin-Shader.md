@@ -29,7 +29,8 @@ There are 5 tint colors. Each of these are linked to either the material mask te
 <br> `Tint Color 4:` RGB Color picker. If the Material Color Mask is enabled this will use the green channel of the Material Mask texture to blend itself over the previous Tint Color. Otherwise its linked to the first region of the material ID mask (#4E4E4E)
 <br> `Tint Color 5:` RGB Color picker. If the Material Color Mask is enabled this will use the blue channel of the Material Mask texture to blend itself over the previous Tint Color. Otherwise its linked to the first region of the material ID mask (#B1B1B1)
 
-https://github.com/Melioli/HoyoToon/assets/46613923/8a488440-afd1-4426-a79d-25e9f985f940
+https://github.com/Melioli/HoyoToon/assets/31974197/0dc21099-e118-48bb-85eb-282bbab1c628
+
 
 ### Alpha Options 
 <br> `Diffuse Alpha Channel:` Within the drop down menu there are 3 options: `None`. `Transparency`, & `Glow`. `None` will remove any transparency and set the material to be opaque. `Transparency` will use the alpha channel as regular transparency. `Glow` is linked to the Emission calculation which is located in the Special Effects category. 
@@ -243,7 +244,8 @@ In order to give the stars and clouds varying colors, genshin uses a color ramp 
 <br> `Cloud Texture Brightness:` The brightness of the background clouds texture. 
 <br> `Cloud Texture Height:` The UV position offset of the cloud texture. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/31591e0a-dd9f-4f96-80e4-63197b1f1ad9
+
+https://github.com/Melioli/HoyoToon/assets/31974197/bdd75a52-3b06-4d25-adb4-ae62256a8e1f
 
 ### Fresnel
 This is another rim light effect. 
