@@ -2,7 +2,7 @@
 If your model comes with a material JSON ripped using Asset Studio, you can use the material generation script that comes with the shaders. 
 You can do this by selecting all the jsons, right clicking, and choosing the `Generate HSR Materials` script. This will generate a new material with all the properties and variants set properly. The only thing that wont be set are the textures, you will need to do that yourself. 
 
-![HoyoToon_GeneratingMaterials](https://github.com/Melioli/HoyoToon/assets/46613923/aead773d-69cb-4f44-8ac9-5d1d676b70fe)
+![6pS3pzRa5s](https://github.com/Melioli/HoyoToon/assets/46613923/0983a978-72dd-4d20-a504-075d0a841601)
 
 # Modifying Material Properties
 The shader comes with a lot of properties for you to modify and play around with yourself. 
@@ -25,7 +25,7 @@ This section is where you will find the properties of the shader that control th
 <br> `Front Face Color:` RGB Color picker, color tint for the front facing polygons.
 <br> `Back Face Color:` RGB Color picker, color tint for the back facing polygons. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/11ea518b-9005-4d9e-a9fe-a1173f666eb1
+https://github.com/Melioli/HoyoToon/assets/46613923/78025640-8f53-4a6c-a1b8-57ad491035e1
 
 ## Face
 This menu will only appear if your material type is set to Face. This contains the necessary options to control the face shading.
@@ -46,7 +46,7 @@ This menu will only appear if your material type is set to Face. This contains t
 <br> `Forward Vector | XYZ:` This controls the forward facing vector direction for the face. It will be different depending on how you exported your model.
 <br> `Right Vector | XYZ:` This controls the right facing vector direction for the face. It will be different depending on how you exported your model.
 
-![image](https://github.com/Melioli/HoyoToon/assets/46613923/a847f876-783e-4b51-9ff8-0f8a933438ff)
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/8ff56a2a-c810-496a-a3c7-757990446067)
 
 ## Hair
 This category will only show up if you have the material type set to `Hair`. 
@@ -75,7 +75,7 @@ Star Rail uses a screenspace effect for its main set of rim lights.
 <br> `Rim Type 0-7:` Slider that controls the blend mode of the rim light. 
 <br> `Rim Dark 0-7:` Slider that controls the Rim Light Shininess exponent. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/90a5bb8d-b60e-4f9a-ab12-fe0ac551435e
+https://github.com/Melioli/HoyoToon/assets/46613923/8447319b-84a6-4854-948a-21682f0a6ec0
 
 
 ## Specular
@@ -86,7 +86,8 @@ https://github.com/Melioli/HoyoToon/assets/46613923/90a5bb8d-b60e-4f9a-ab12-fe0a
 <br>`Specular Roughness 0-7:` Slider that controls the edge softness per sub material.
 <br>`Specular Intensity 0-7:` Slider that controls the specular intensity per sub material. 
 
-https://github.com/Melioli/HoyoToon/assets/46613923/121c3aab-3df9-44f0-9eb8-c5457625661c
+https://github.com/Melioli/HoyoToon/assets/46613923/b6f388e0-120d-454d-9c96-c356b7c2f90d
+
 
 ## Stockings
 <br>`Enable Stockings:` Turns on or off the stocking shading. 
@@ -99,7 +100,8 @@ https://github.com/Melioli/HoyoToon/assets/46613923/121c3aab-3df9-44f0-9eb8-c545
 <br>`Stockings Texture Intensity:` Slider that controls the intensity of the tiled roughness texture
 <br>`Stockings Lighted Width:` Slider that controls the width of the lightened stocking area
 
-https://github.com/Melioli/HoyoToon/assets/46613923/33489991-db76-4e6d-ac6c-89573a0a7b62
+Uploading HoyoToon_StarRail_Stockings.mp4…
+
 
 ## Special Effects
 ### Emission
@@ -109,7 +111,7 @@ https://github.com/Melioli/HoyoToon/assets/46613923/33489991-db76-4e6d-ac6c-8957
 <br>`Emission Threshold:` Slider that controls the amount of the emission mask to use. 
 <br>`Emission Intensity:` Controls the overall intensity of the emission.
 
-https://github.com/Melioli/HoyoToon/assets/46613923/f70b3983-2412-43a4-9d76-c4debc4d1e9d 
+https://github.com/Melioli/HoyoToon/assets/46613923/f0b7428b-0733-4a5a-8231-0ec58600ae8f
 
 ## Outlines
 <br>`Enable FOV Scaling:` Turns on or off use of FOV scaling on the outlines. 
