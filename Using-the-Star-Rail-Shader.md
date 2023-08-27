@@ -118,7 +118,7 @@ https://github.com/Melioli/HoyoToon/assets/46613923/f70b3983-2412-43a4-9d76-c4de
 ### Outline Color
 <br>`Face Outline Color:` RGB Color picker, the color of the faces outline.
 <br>`Outline Color 0-7:` RGB Color picker, controls the color of the outlines per sub material.
-###
+### Lip Outlines
 <br>`Lip _Outline Show Start:` Slider that controls the scale of the face lip line.
 <br>`Lip _Outline Show Max:` Slider that controls the scale of the face lip line.
 <br>`Lip _Outline Show Start:` Slider that controls the scale of the face lip line.
