@@ -89,16 +89,15 @@ https://github.com/Melioli/HoyoToon/assets/46613923/90a5bb8d-b60e-4f9a-ab12-fe0a
 https://github.com/Melioli/HoyoToon/assets/46613923/121c3aab-3df9-44f0-9eb8-c5457625661c
 
 ## Stockings
-<br>`Enable Stockings:`
-<br>`Stocking Range Texture:`
-<br>`Stocking Color:`
-<br>`Stocking Darkened Color:`
-<br>`Stockings Power:`
-<br>`Stockings Rim Width:`
-<br>`Stockings Lighted Intensity:`
-<br>`Stockings Texture Intensity:`
-<br>`Stockings Lighted Width:`
-<br>`Stockings Thickness:`
+<br>`Enable Stockings:` Turns on or off the stocking shading. 
+<br>`Stocking Range Texture:` The texture slot for the stocking texture. 
+<br>`Stocking Color:` RGB Color picker, main stocking color tint
+<br>`Stocking Darkened Color:` RGB Color picker, darker stocking tint
+<br>`Stockings Power:` Slider that controls the darkened stocking rim exponent 
+<br>`Stockings Rim Width:` Slider that controls the darkened stocking rim width. 
+<br>`Stockings Lighted Intensity:` Slider that controls the intesnity of the dark color.
+<br>`Stockings Texture Intensity:` Slider that controls the intensity of the tiled roughness texture
+<br>`Stockings Lighted Width:` Slider that controls the width of the lightened stocking area
 
 https://github.com/Melioli/HoyoToon/assets/46613923/33489991-db76-4e6d-ac6c-89573a0a7b62
 
