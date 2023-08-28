@@ -32,7 +32,7 @@ To make sure that your model keeps their rim lights intact when entering all wor
 
 
 # Setting FBX import settings
-> ⚠️   
+> ## ⚠️   
 > This is only accurate for datamined assets.
 
 Hoyoverse models require a simple setting changes to make sure the shading and everything is will work correctly. If you do not set the correct settings many things such as rimlights and outlines may not work correctly.
