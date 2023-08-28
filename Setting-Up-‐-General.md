@@ -1,5 +1,3 @@
-
-
 # Setting up your unity project
 The shader requires that your unity project use the built-in render pipeline as well as setting the color space to linear rather than gamma. 
 You can change the color space setting here: **Edit > Project Settings > Player > Other Settings > Color Space**
@@ -28,6 +26,6 @@ Both Genshin and Star Rail often use a secondary set of normals as the outline f
 
 https://github.com/Melioli/HoyoToon/assets/46613923/eb85e50d-9448-436b-aa7b-3b9e52c3ae68
 
-
-
- 
+# Keeping Rim Lights intact for HSR and GI models in all VRChat worlds
+To make sure that your model keeps their rim lights intact when entering all worlds in VRChat, you will need to attach a directional light to your character model. You can do this by dragging and dropping the `AvatarLight` prefab onto your model. You can find this prefab in the `Dependencies` folder.
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/78b0b003-124a-42bf-82b9-6c0541584deb)
