@@ -207,6 +207,14 @@ Adds an emissive (glow) effect to the material depending on the values inputted.
 https://github.com/Melioli/HoyoToon/assets/46613923/1a6b0d50-b0f1-48c8-981d-962bab449cf2
 
 
+### Outline Glow
+<br> Makes the outlines emissive
+<br>`Enable Outline Emission:` Toggles emissive outlines on or off. 
+<br>`Outline Emission Intensity:` A slider that controls the intensity of the emissiveness of the outlines. 
+<br><h4>Outline Emission Colors</h4>
+<br>`Outline Emission Color 1-5:` RGB Color picker, color tints for the emissive color.
+
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/6d5b4bf1-c880-4c29-a09f-9a97f305f09d)
 
 ### Texture Animation
 Standard UV scrolling animation options
