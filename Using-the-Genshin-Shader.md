@@ -31,12 +31,17 @@ There are 5 tint colors. Each of these are linked to either the material mask te
 
 https://github.com/Melioli/HoyoToon/assets/46613923/9f495a2c-68f8-4cda-b663-bc3f849d93e8
 
-
 ### Alpha Options 
 <br> `Diffuse Alpha Channel:` Within the drop down menu there are 3 options: `None`. `Transparency`, & `Glow`. `None` will remove any transparency and set the material to be opaque. `Transparency` will use the alpha channel as regular transparency. `Glow` is linked to the Emission calculation which is located in the Special Effects category. 
 <p align="left">
-  <img src="https://github.com/Melioli/HoyoToon/assets/46613923/d0bd45ff-6b1b-4d3c-9e1c-52dcef672772" alt=""/>
+  <img src="https://github.com/Melioli/HoyoToon/assets/46613923/e2f652cd-9f22-4748-8fc1-49f34b638a0e" alt=""/>
 </p>
+
+<br><h4>Ghosting</h4>
+See-through effect. The alpha of the color tint controls the transparency of the material.
+<br> `Enable Ghost Mode:` Toggles on and off the see-through mode, this will automatically set the blend mode and render queue for you so it works properly.
+
+![image](https://github.com/Melioli/HoyoToon/assets/46613923/49c4048c-73bf-4930-8e76-783d7ee9fba9)
 
 ### Details
 The blue channel of the normal map texture contains a detail line texture. This helps enhance certain lines by making them thicker or thinner depending on the models distance from the camera. 
@@ -47,7 +52,6 @@ The blue channel of the normal map texture contains a detail line texture. This 
 <br> `Texture Line Color:` HDR Color Picker, this is the color tint for the detail lines. 
 
 https://github.com/Melioli/HoyoToon/assets/46613923/3f718f5d-6446-4d31-9ebd-8639146eb937
-
 
 ### Material IDs
 Here you will find the options for turning on or off the different sub materials within in one material. There are at most 5 being used at once, with 4 being toggleable. The very first material region uses a color value of #000000 in the lightmap alpha channel.
@@ -106,7 +110,6 @@ The diffuse face texture of a genshin model usually comes with a blush mask stor
 <br> `Nose Blush Color:` Color picker for the nose blush color to be blended
 <br> `Face Blush Color:` Color picker for the face blush color to be blended
 
-
 ## Lighting Options
 These are where the general shading options are, `Shadow` & `Rim Light`.
 ### Shadow
@@ -135,7 +138,6 @@ Genshin Impact uses a screenspace effect for its main set of rim lights.
 
 https://github.com/Melioli/HoyoToon/assets/46613923/08e41933-5cf8-4203-9499-fda95b56e4b5
 
-
 ## Reflections
 There are two kinds of reflections on genshin impact models: `Metallic` & `Specular`.
 ### Metallics
@@ -160,7 +162,6 @@ Genshin uses a greyscale matcap sphere map specifically so they can adjust the c
 
 https://github.com/Melioli/HoyoToon/assets/46613923/9cf5f8df-ae0d-4bcc-bac8-81500254b195
 
-
 ### Specular Reflections
 Genshin's other form of reflection. Specular Highlights. These work like your standard non-realistic specular highlights with the added feature of being sharp at the edges.
 <br> `Enable Specular:` Turns on or off the use of the specular highlights. 
@@ -169,7 +170,6 @@ Genshin's other form of reflection. Specular Highlights. These work like your st
 <br> `Specular Color:` RGB Color picker, this is the specular color for the entire material.
 
 https://github.com/Melioli/HoyoToon/assets/46613923/e0cb54fc-3f0d-4e04-a836-82f5bb87d379
-
 
 ## Outlines
 Outline settings
@@ -183,9 +183,7 @@ Outline settings
 <br>`Outline Width Adjust Scales:` This property controls the width scale of the outlines at certain distances. X = near, Y = mid, Z = far.
 <br>`Outline Width Adjust Zs:` These are the distance values that are used for determining which width scales to use.  X = near, Y = mid, Z = far.
 
-
 https://github.com/Melioli/HoyoToon/assets/46613923/a1565106-c332-4b01-99cb-2d5595ec6a86
-
 
 ## Special Effects
 There are a few special effects to use on your materials. 
@@ -206,12 +204,12 @@ Adds an emissive (glow) effect to the material depending on the values inputted.
 
 https://github.com/Melioli/HoyoToon/assets/46613923/1a6b0d50-b0f1-48c8-981d-962bab449cf2
 
-
 ### Outline Glow
 <br> Makes the outlines emissive
 <br>`Enable Outline Emission:` Toggles emissive outlines on or off. 
 <br>`Outline Emission Intensity:` A slider that controls the intensity of the emissiveness of the outlines. 
 <br><h4>Outline Emission Colors</h4>
+If you want to turn off the emission for certain material IDs, simply set the color to black. This will return it to its original outline color without the emissiveness. 
 <br>`Outline Emission Color 1-5:` RGB Color picker, color tints for the emissive color.
 
 ![image](https://github.com/Melioli/HoyoToon/assets/46613923/6d5b4bf1-c880-4c29-a09f-9a97f305f09d)
@@ -257,9 +255,7 @@ In order to give the stars and clouds varying colors, genshin uses a color ramp 
 <br> `Cloud Texture Brightness:` The brightness of the background clouds texture. 
 <br> `Cloud Texture Height:` The UV position offset of the cloud texture. 
 
-
 https://github.com/Melioli/HoyoToon/assets/46613923/8be02652-1f88-4d27-9bad-af537b02ed12
-
 
 ### Fresnel
 This is another rim light effect. 
