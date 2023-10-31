@@ -16,6 +16,7 @@ To ensure the shader works properly textures have specific import settings:
 | Shadow Ramps | On |     Leave as is      |        Off        |   Clamp   |     Off     | 
 | Specular Ramps | Off |  Leave as is      |        Off        |   Clamp   |     Off     | 
 | Normal Maps | Off |     Leave as is      |        Off        |  Repeat   |     Off     | 
+| Metal Maps | On |     Leave as is      |        Off        |  Repeat   |     Off     | 
 | MaterialIDValuesLUT | Off | None |        Off        |  Repeat   |     Off     | 
 | Weapon Pattern <br>(**Eff_WeaponsTotem_Grain_00.png**)</br> | Off | Leave as is | Off | Repeat | Off |
 | Weapon Dissolve <br>(**Eff_WeaponsTotem_Dissolve_00.png**)</br> | Off | Leave as is | Off | Clamp | Off |
